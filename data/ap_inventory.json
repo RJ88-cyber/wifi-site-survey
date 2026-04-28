@@ -44,7 +44,8 @@
     "tx_power": 20,
     "location": "Building B, Floor 1, Open Office",
     "status": "planned",
-    "firmware_version": "8.10.0.1"
+    "firmware_version": "8.10.0.1",
+    "note": "pending floor 3 survey"
   },
   {
     "ap_id": "AP-05",
