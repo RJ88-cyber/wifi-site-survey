@@ -41,7 +41,7 @@
     "bssid": "AA:BB:CC:DD:EE:04",
     "channel": 1,
     "band": "6 GHz",
-    "tx_power": 20,
+    "tx_power": 30,
     "location": "Building B, Floor 1, Open Office",
     "status": "planned",
     "firmware_version": "8.10.0.1",
