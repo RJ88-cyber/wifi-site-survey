@@ -17,7 +17,7 @@
     "bssid": "AA:BB:CC:DD:EE:02",
     "channel": 6,
     "band": "2.4 GHz",
-    "tx_power": 14,
+    "tx_power": 11,
     "location": "Building A, Floor 1, East Wing",
     "status": "deployed",
     "signal_quality": "marginal",
