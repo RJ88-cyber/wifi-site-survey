@@ -1,3 +1,5 @@
+# Channel planning constants
+
 """WiFi site-survey utilities for the Copilot features demo."""
 
 import json
